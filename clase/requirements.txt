@@ -1,0 +1,8 @@
+fastapi
+fastapi-cors
+uvicorn
+gunicorn
+httptools
+openai
+python-multipart
+python-dotenv

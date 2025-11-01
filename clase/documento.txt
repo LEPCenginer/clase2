@@ -1,0 +1,2 @@
+INSTRUCCIÓN: Por favor, devuelve los tres primeros números primos.
+Responde únicamente con los números separados por comas, sin texto adicional.
